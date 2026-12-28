@@ -1,0 +1,31 @@
+body {
+    max-width: 46rem;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+    color: #222;
+    background: white;
+    font: 1rem/1.5 "Times New Roman", Times, serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.portrait { width: min(40%, 15rem); height: auto; }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.5rem; }
+h3 { margin-top: 1rem; font-size: 1.1rem; }
+section { margin-top: 1.75rem; }
+p { margin: .5rem 0; }
+a { color: #164b78; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+.lab-logo { display: block; width: min(65%, 12rem); margin: 1rem auto 1.5rem; }
+.lab-logo img { display: block; width: 100%; height: auto; }
+footer { margin-top: 2rem; color: #555; font-size: .875rem; }
+.skip { position: absolute; top: -5rem; background: white; }
+.skip:focus { top: .25rem; }
